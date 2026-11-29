@@ -143,3 +143,50 @@ A change is done when all are true:
 2. Typecheck, tests, and build pass
 3. Contracts are synced across db/shared/server/ui
 4. Docs updated when behavior or commands change
+
+
+---
+
+## ⛔ Git Flow Guard (OBRIGATÓRIO)
+
+Este projeto usa proteção de branches.
+
+### Regras BLOQUEANTES
+
+1. **ANTES de editar**: Verificar branch atual
+   ```bash
+   git rev-parse --abbrev-ref HEAD
+   ```
+
+2. **Branches protegidas** (NÃO editar diretamente):
+   | Branch | Status |
+   |--------|--------|
+   | `main` / `master` | 🔴 Protegida |
+   | `develop` | 🔴 Protegida |
+
+3. **Se em branch protegida**:
+   - Perguntar ao usuário: Feature / Bugfix / Hotfix / Release
+   - Criar branch: `git checkout -b <tipo>/<nome>`
+
+4. **Branches de trabalho** (pode editar):
+   - `feat/*`, `feature/*`, `fix/*`, `perf/*`, `hotfix/*`, `ci/*`, `chore/*`, `docs/*`, `style/*`, `test/*`, `refactor/*`, `release/*`
+
+📖 **Detalhes completos**: `.context/skills/git-flow-guard/SKILL.md`
+
+
+---
+
+## 🔄 Handoff - Salvar e Retomar Contexto
+
+**Gatilhos de pausa**: "parar por hoje", "continuar amanhã", "salvar trabalho"
+→ Perguntar se quer salvar contexto para retomar depois
+
+**Ao iniciar sessão**: Verificar `.context/workflow/handoff.yaml`
+
+**Comando**: `/handoff`
+
+📖 `.context/skills/handoff/SKILL.md`
+## AI Context References
+- Documentation index: `.context/docs/README.md`
+- Agent playbooks: `.context/agents/README.md`
+

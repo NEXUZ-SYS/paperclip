@@ -48,3 +48,8 @@ tests/e2e/test-results/
 tests/e2e/playwright-report/
 .superset/
 .claude/worktrees/
+
+# AI Context Template
+.context/workflow/archive/
+.history/
+.claude/settings.local.json

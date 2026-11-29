@@ -1,0 +1,22 @@
+project:
+  name: "ai-context-initialization"
+  scale: QUICK
+  started: "2026-03-18T00:23:03.491Z"
+  current_phase: E
+
+phases:
+  P:
+    status: skipped
+    reason: "Not required for scale QUICK"
+  R:
+    status: skipped
+    reason: "Not required for scale QUICK"
+  E:
+    status: in_progress
+    started_at: "2026-03-18T00:23:03.491Z"
+  V:
+    status: pending
+  C:
+    status: skipped
+    reason: "Not required for scale QUICK"
+
